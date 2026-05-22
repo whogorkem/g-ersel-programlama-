@@ -1,0 +1,116 @@
+namespace OkulOtomasyonuApp
+{
+    partial class DisiplinForm
+    {
+        private System.ComponentModel.IContainer components = null;
+        protected override void Dispose(bool disposing) { if (disposing && (components != null)) components.Dispose(); base.Dispose(disposing); }
+        private void InitializeComponent()
+        {
+            this.dataGridView1 = new System.Windows.Forms.DataGridView();
+            this.panelRight = new System.Windows.Forms.Panel();
+            this.groupBox1 = new System.Windows.Forms.GroupBox();
+            this.label1 = new System.Windows.Forms.Label(); 
+            this.label2 = new System.Windows.Forms.Label(); 
+            this.label3 = new System.Windows.Forms.Label(); 
+            this.label4 = new System.Windows.Forms.Label();
+            this.txtOgrenciID = new System.Windows.Forms.TextBox(); 
+            this.txtAciklama = new System.Windows.Forms.TextBox(); 
+            this.txtCeza = new System.Windows.Forms.TextBox(); 
+            this.dtpTarih = new System.Windows.Forms.DateTimePicker();
+            this.btnEkle = new System.Windows.Forms.Button(); 
+            this.btnGuncelle = new System.Windows.Forms.Button();
+            this.btnSil = new System.Windows.Forms.Button(); 
+            this.lblSeciliID = new System.Windows.Forms.Label();
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
+            this.panelRight.SuspendLayout();
+            this.groupBox1.SuspendLayout();
+            this.SuspendLayout();
+            
+            // dataGridView1
+            this.dataGridView1.AllowUserToAddRows = false; 
+            this.dataGridView1.AllowUserToDeleteRows = false;
+            this.dataGridView1.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.dataGridView1.BackgroundColor = System.Drawing.Color.White;
+            this.dataGridView1.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dataGridView1.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            this.dataGridView1.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridView1_CellClick);
+
+            // panelRight
+            this.panelRight.Dock = System.Windows.Forms.DockStyle.Right;
+            this.panelRight.Width = 320;
+            this.panelRight.BackColor = System.Drawing.Color.WhiteSmoke;
+            this.panelRight.Controls.Add(this.groupBox1);
+
+            this.groupBox1.Location = new System.Drawing.Point(10, 10);
+            this.groupBox1.Size = new System.Drawing.Size(300, 480);
+            this.groupBox1.Text = "Kurul Kaydı";
+            this.groupBox1.Controls.Add(this.label1); this.groupBox1.Controls.Add(this.txtOgrenciID);
+            this.groupBox1.Controls.Add(this.label2); this.groupBox1.Controls.Add(this.dtpTarih);
+            this.groupBox1.Controls.Add(this.label3); this.groupBox1.Controls.Add(this.txtAciklama);
+            this.groupBox1.Controls.Add(this.label4); this.groupBox1.Controls.Add(this.txtCeza);
+            this.groupBox1.Controls.Add(this.btnEkle); this.groupBox1.Controls.Add(this.btnGuncelle); this.groupBox1.Controls.Add(this.btnSil);
+            this.groupBox1.Controls.Add(this.lblSeciliID);
+
+            // Labels & TextBoxes
+            this.label1.Location = new System.Drawing.Point(20, 40); this.label1.Text = "Öğrenci ID:";
+            this.txtOgrenciID.Location = new System.Drawing.Point(100, 37); this.txtOgrenciID.Size = new System.Drawing.Size(180, 23);
+            
+            this.label2.Location = new System.Drawing.Point(20, 80); this.label2.Text = "Tarih:";
+            this.dtpTarih.Location = new System.Drawing.Point(100, 77); this.dtpTarih.Size = new System.Drawing.Size(180, 23); this.dtpTarih.Format = System.Windows.Forms.DateTimePickerFormat.Short;
+
+            this.label3.Location = new System.Drawing.Point(20, 120); this.label3.Text = "Açıklama:";
+            this.txtAciklama.Location = new System.Drawing.Point(100, 117); this.txtAciklama.Size = new System.Drawing.Size(180, 23);
+
+            this.label4.Location = new System.Drawing.Point(20, 160); this.label4.Text = "Ceza/Karar:";
+            this.txtCeza.Location = new System.Drawing.Point(100, 157); this.txtCeza.Size = new System.Drawing.Size(180, 23);
+
+            this.lblSeciliID.Location = new System.Drawing.Point(20, 20); this.lblSeciliID.Visible = false;
+
+
+            // Buttons
+            this.btnEkle.Location = new System.Drawing.Point(100, 210); this.btnEkle.Size = new System.Drawing.Size(180, 40);
+            this.btnEkle.Text = "  Kaydet"; this.btnEkle.Image = LoadIcon("Icons\\add.png");
+            this.btnEkle.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
+            this.btnEkle.Click += new System.EventHandler(this.btnEkle_Click);
+
+            this.btnGuncelle.Location = new System.Drawing.Point(100, 260); this.btnGuncelle.Size = new System.Drawing.Size(180, 40);
+            this.btnGuncelle.Text = "  Güncelle"; this.btnGuncelle.Image = LoadIcon("Icons\\update.png");
+            this.btnGuncelle.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
+            this.btnGuncelle.Click += new System.EventHandler(this.btnGuncelle_Click);
+
+            this.btnSil.Location = new System.Drawing.Point(100, 310); this.btnSil.Size = new System.Drawing.Size(180, 40);
+            this.btnSil.Text = "  Sil"; this.btnSil.Image = LoadIcon("Icons\\delete.png");
+            this.btnSil.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
+            this.btnSil.Click += new System.EventHandler(this.btnSil_Click);
+
+            // DisiplinForm
+            this.ClientSize = new System.Drawing.Size(950, 520);
+            this.Controls.Add(this.dataGridView1);
+            this.Controls.Add(this.panelRight);
+            this.Text = "Disiplin Kurulu";
+            this.Load += new System.EventHandler(this.DisiplinForm_Load);
+            
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
+            this.panelRight.ResumeLayout(false);
+            this.groupBox1.ResumeLayout(false);
+            this.groupBox1.PerformLayout();
+            this.ResumeLayout(false);
+        }
+
+        private System.Drawing.Image LoadIcon(string path) {
+            try { return System.Drawing.Image.FromFile(path); } catch { return null; }
+        }
+        private System.Windows.Forms.DataGridView dataGridView1;
+        private System.Windows.Forms.Panel panelRight;
+        private System.Windows.Forms.GroupBox groupBox1;
+        private System.Windows.Forms.Label label1, label2, label3, label4, lblSeciliID;
+        private System.Windows.Forms.TextBox txtOgrenciID, txtAciklama, txtCeza;
+        private System.Windows.Forms.DateTimePicker dtpTarih;
+        private System.Windows.Forms.Button btnEkle, btnGuncelle, btnSil;
+    }
+}
+
+
+
+
+
